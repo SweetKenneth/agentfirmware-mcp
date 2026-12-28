@@ -1,0 +1,14 @@
+AgentFirmware
+Copyright 2026 Kenneth E. Sweet Jr.
+
+The files in this repository are licensed under the Apache License, Version 2.0
+(see LICENSE), except for the following.
+
+1. The name "AgentFirmware", its logo and the drawings in art/ are not covered
+   by the Apache License. All rights reserved. You may use the name to say where
+   this software came from, and you may keep the drawings in an unmodified copy
+   or fork of this repository.
+
+2. The AgentFirmware engine is proprietary software of Kenneth E. Sweet Jr. It
+   is not open source and is not included in this repository. Published copies
+   of the compiled engine are licensed under LICENSE-ENGINE.md.
