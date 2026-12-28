@@ -59,13 +59,17 @@ More than 380 jobs are listed with real answers on the [tools page](https://agen
 
 Say **"be my bookkeeper"**, **investigator**, **shop owner** or **developer**. Your agent keeps its own name and voice, and picks up the right jobs and a sensible way to work. Say "back to normal" when you're done. [Meet them](https://agentfirmware.com/identities).
 
-## The tool
+## The tools
 
 | Tool | What it does |
 |---|---|
 | `firmware_execute` | Takes one task in plain words, up to 4,000 characters, and returns the answer with a receipt. Optional: `goal`, `context`, `identity`. |
+| `yapfm` | Lists yapFM's radio stations, says what's playing and gives you the live stream. |
+| `harvest_repo` | Reads a public GitHub project and shows what's useful in it. Free for 3 projects a month, reading only. |
+| `run_gauntlet` | Checks a public GitHub project of yours and reports back. Free for 3 projects a month, no repairs. |
+| `library_search`, `build_intent`, `write_to_repo` | Match parts, build with them and send you a pull request. These need your own [SHPBL](https://shpbl.com) account. |
 
-Your app may list a few more tools. They belong to the site owner's account and turn everyone else away.
+The last five run at SHPBL, our sister site. Add your SHPBL key on your [account page](https://agentfirmware.com/account) and your plan there sets the limits, not us. Never paste a key into a chat.
 
 Requests in English work best. Short ones in Spanish, Portuguese, French, German, Italian, Chinese, Japanese and Korean are read too. No native speaker has checked those yet.
 
@@ -82,7 +86,7 @@ node tools/read-receipt.mjs "<the link>"
 ## What it won't do
 
 - Chat, write or draw. Your AI does that.
-- Change your files or act in your accounts.
+- Act in your accounts. The one exception is a pull request to your own repository, and only if you add an SHPBL account and say yes to it.
 - Guess. If it can't read a request, it says so and runs nothing.
 
 It misses things. On the last requests it had never seen before, the Shop Owner answered 20 of 35 and the Developer 43 of 51. None of those answers were wrong, and it declined the rest or asked a question. We wrote that test ourselves, so check anything that matters.
